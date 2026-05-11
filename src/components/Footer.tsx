@@ -48,10 +48,6 @@ const Footer = () => {
             <h3 className="mb-3 text-sm font-semibold text-foreground">Developer</h3>
             <div className="space-y-2 text-sm text-muted-foreground">
               <div>
-                <p className="font-medium text-foreground">Alisha Naaz</p>
-                <p className="text-xs">Frontend Developer</p>
-              </div>
-              <div>
                 <p className="font-medium text-foreground">Nidhi Rai</p>
                 <p className="text-xs">Backend Developer</p>
               </div>

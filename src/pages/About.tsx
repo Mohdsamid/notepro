@@ -13,12 +13,6 @@ const About = () => {
 
   const developers = [
     {
-      name: "Alisha Naaz",
-      role: "Frontend Developer",
-      bio: "Passionate about clean UI design and building user-friendly web experiences.",
-      initials: "AN",
-    },
-    {
       name: "Nidhi Rai",
       role: "Backend Developer",
       bio: "Focused on backend logic, databases, and making applications run smoothly.",
@@ -113,8 +107,8 @@ const About = () => {
       </section>
 
       <section className="container py-6 pb-12">
-        <h2 className="mb-5 text-2xl font-semibold text-foreground">Meet the Developers</h2>
-        <div className="grid gap-6 md:grid-cols-2">
+        <h2 className="mb-5 text-2xl font-semibold text-foreground">Meet the Developer</h2>
+        <div className="grid gap-6 md:grid-cols-1">
           {developers.map((dev) => (
             <Card key={dev.name}>
               <CardContent className="flex gap-4 pt-6">

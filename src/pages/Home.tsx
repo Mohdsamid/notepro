@@ -275,7 +275,7 @@ const Home = () => {
                 <Code className="h-3.5 w-3.5" /> About the developer
               </div>
               <h2 className="mb-2 text-3xl font-bold text-foreground md:text-4xl">
-                Built by Alisha Naaz &amp; Nidhi Rai
+                Built by Nidhi Rai
               </h2>
               <p className="mb-4 leading-relaxed text-muted-foreground">
                 NoteShare is a final-year project crafted by{" "}
