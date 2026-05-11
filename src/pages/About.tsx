@@ -14,7 +14,7 @@ const About = () => {
   const developers = [
     {
       name: "Nidhi Rai",
-      role: "Backend Developer",
+      role: "Full Stack Developer",
       bio: "Focused on backend logic, databases, and making applications run smoothly.",
       initials: "NR",
     },
